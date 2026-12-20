@@ -5,7 +5,7 @@
   "alternateName": "Charlie-Wang-03",
   "url": "https://github.com/Charlie-Wang-03",
   "mainEntityOfPage": "https://github.com/Charlie-Wang-03",
-  "description": "Applied Mathematics M.S. student at Fudan University with public work in Scientific Machine Learning, AI for Science & Mathematics, AI agents and agent reliability, reproducible research workflows, scientific computing, and open-source engineering.",
+  "description": "M.S. student in Applied Mathematics at Fudan University working on reliable AI agent infrastructure and neural operators for partial differential equations.",
   "affiliation": {
     "@type": "CollegeOrUniversity",
     "name": "Fudan University",
@@ -34,55 +34,62 @@
     }
   ],
   "knowsAbout": [
+    "Agent Infrastructure",
+    "Agent Reliability",
+    "Agent Evaluation",
+    "Observability",
     "Applied Mathematics",
     "Scientific Machine Learning",
     "Neural Operators",
     "Partial Differential Equations",
-    "AI for Science",
-    "AI for Mathematics",
-    "AI Agents",
-    "Agent Reliability",
-    "Research Intelligence",
-    "Reproducible Research",
+    "Formal Verification",
     "Scientific Computing",
-    "Open-source Engineering",
-    "Developer Tooling",
-    "Human-AI Collaboration"
+    "AI for Mathematics",
+    "Open-source Engineering"
   ],
   "subjectOf": [
     {
-      "@type": "CreativeWork",
-      "name": "AI4Math Chronicle",
-      "url": "https://github.com/Charlie-Wang-03/ai4math-chronicle"
+      "@type": "SoftwareSourceCode",
+      "name": "Sightline",
+      "url": "https://github.com/Charlie-Wang-03/dsh-sightline",
+      "description": "Compares observed instruction loading in DeepSeek Harness with predictions for Codex and Claude Code.",
+      "programmingLanguage": "TypeScript"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "Lean4Terms",
+      "url": "https://github.com/lean-cn-law/lean4terms",
+      "description": "Models platform rules and checks alternative interpretations with Lean 4 and Z3.",
+      "programmingLanguage": [
+        "Lean",
+        "Python"
+      ]
     },
     {
       "@type": "CreativeWork",
-      "name": "Creative-Intelligence upstream contribution on resumable mathematical discovery",
-      "url": "https://github.com/DeepMathLLM/Creative-Intelligence/pull/7"
+      "name": "LeanLawBench (upstream contribution)",
+      "url": "https://github.com/lean-cn-law/lean-cn-law/pull/2197",
+      "description": "Adds task specifications, parallel local agent evaluation, and offline verification to LEAN-CHINA-LAW."
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "AI4Math Chronicle",
+      "url": "https://github.com/Charlie-Wang-03/ai4math-chronicle",
+      "description": "Bilingual timeline of mathematical AI milestones with primary sources and verification status."
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "Agentic Simulation Lab",
+      "url": "https://github.com/Charlie-Wang-03/agentic-simulation-lab",
+      "description": "Orchestrates Ansys simulations and evaluates solver output against physical criteria.",
+      "programmingLanguage": "Python"
     },
     {
       "@type": "SoftwareSourceCode",
       "name": "AI4Math Radar",
       "url": "https://github.com/Charlie-Wang-03/ai4math-radar",
+      "description": "Independently maintained research feed derived from AIHOT, with reports grouped by event.",
       "programmingLanguage": "TypeScript"
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "name": "Sightline",
-      "url": "https://github.com/Charlie-Wang-03/dsh-sightline",
-      "programmingLanguage": "TypeScript"
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "name": "Zotero Mirror",
-      "url": "https://github.com/Charlie-Wang-03/zotero-mirror",
-      "programmingLanguage": "Python"
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "name": "SLURM Dashboard",
-      "url": "https://github.com/Charlie-Wang-03/slurm-dashboard",
-      "programmingLanguage": "Python"
     }
   ],
   "email": "mailto:yichuancharliewang@gmail.com"

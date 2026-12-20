@@ -6,6 +6,7 @@ All notable changes to this repository will be documented here.
 
 ### Added
 
+- [Contribution notes](CONTRIBUTIONS.md) with merged work, proposals, and a technical report.
 - Repository governance documents.
 - Security and contribution guidelines.
 - A portfolio section highlighting selected public projects.
@@ -28,6 +29,7 @@ All notable changes to this repository will be documented here.
 
 ### Changed
 
+- Focused both profiles on agent infrastructure and scientific machine learning. Moved merged contributions ahead of the six project cards and synchronized the public references and JSON-LD.
 - Expanded the bilingual upstream contribution summaries with the engineering problem, individual change, and outcome for each PR.
 - Restored the original full About text and three-row project card layout in both languages, with the six selected projects and upstream work.
 - Restored the original bilingual profile layout, project cards, badges, animated header, and summary footer around the updated portfolio content.
