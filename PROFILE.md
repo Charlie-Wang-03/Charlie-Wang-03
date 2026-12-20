@@ -1,9 +1,6 @@
 # Yichuan Wang — Public Technical Profile
 
-Yichuan Wang (`Charlie-Wang-03`) is an M.S. student in Applied Mathematics at
-Fudan University. His public work currently spans Scientific Machine Learning,
-AI for Science & Mathematics, AI agents and agent reliability, reproducible
-research workflows, scientific computing, and open-source developer tooling.
+Yichuan Wang (`Charlie-Wang-03`) is an M.S. student in Applied Mathematics at Fudan University. He builds infrastructure for reliable AI agents and studies neural operators for partial differential equations.
 
 ## Identity
 
@@ -16,30 +13,28 @@ research workflows, scientific computing, and open-source developer tooling.
 
 ## Current areas
 
-- **Scientific Machine Learning** — neural operators, partial differential
-  equations (PDEs), and learning-based methods for physical systems.
-- **AI for Science & Mathematics** — AI4Science / AI4Math, mathematical AI,
-  evidence-backed research-intelligence tooling, and reproducible workflows.
-- **AI systems and agents** — AI agents, agent reliability, research agents,
-  coding-agent tooling, and workflow infrastructure.
-- **Open-source engineering** — public projects, upstream contributions,
-  testing, provenance, recovery, and developer tooling.
+- **Agent infrastructure** — execution recovery, evaluation, observability, and developer tools.
+- **Scientific machine learning** — neural operator generalization, robustness, and reproducible numerical comparisons.
+- **Formal verification** — counterexample search and automated checks with Lean 4 and Z3.
+
+## Selected merged contributions
+
+- **OpenHands SDK** — Model usage telemetry. [#5029](https://github.com/OpenHands/software-agent-sdk/pull/5029)
+- **Harbor** — Timeout attribution in agent evaluations. [#3491](https://github.com/harbor-framework/harbor/pull/3491)
+- **LEAN-CHINA-LAW** — Checkpoint recovery and dependency-aware verification. [#1919](https://github.com/lean-cn-law/lean-cn-law/pull/1919) · [#2246](https://github.com/lean-cn-law/lean-cn-law/pull/2246)
+- **AIHOT** — Transactional receipts and translation retries. [#161](https://github.com/KKKKhazix/AIHOT/pull/161) · [#203](https://github.com/KKKKhazix/AIHOT/pull/203)
+- **Creative-Intelligence** — Integrity checks for resumed research runs. [#7](https://github.com/DeepMathLLM/Creative-Intelligence/pull/7)
+
+[Contribution details, proposals, and reports](CONTRIBUTIONS.md)
 
 ## Selected public work
 
+- [Sightline](https://github.com/Charlie-Wang-03/dsh-sightline) — Compares observed instruction loading in DeepSeek Harness with predictions for Codex and Claude Code.
+- [Lean4Terms](https://github.com/lean-cn-law/lean4terms) — Models platform rules and checks alternative interpretations with Lean 4 and Z3.
+- [LeanLawBench (upstream contribution)](https://github.com/lean-cn-law/lean-cn-law/pull/2197) — Adds task specifications, parallel local agent evaluation, and offline verification to LEAN-CHINA-LAW.
 - [AI4Math Chronicle](https://github.com/Charlie-Wang-03/ai4math-chronicle) — Bilingual timeline of mathematical AI milestones with primary sources and verification status.
-- [Creative-Intelligence (upstream contribution)](https://github.com/DeepMathLLM/Creative-Intelligence/pull/7) — Merged checks for duplicate objects and missing result archives when resuming mathematical discovery runs.
-- [AI4Math Radar](https://github.com/Charlie-Wang-03/ai4math-radar) — AIHOT-derived feed that groups recent reports by event and links to the underlying sources.
-- [Sightline](https://github.com/Charlie-Wang-03/dsh-sightline) — Compares observed DeepSeek Harness instructions with predictions for Codex and Claude Code.
-- [Zotero Mirror](https://github.com/Charlie-Wang-03/zotero-mirror) — Template for syncing Zotero metadata, notes and annotations into a versioned private GitHub repository.
-- [SLURM Dashboard](https://github.com/Charlie-Wang-03/slurm-dashboard) — Self-hosted cluster dashboard that shows the shell commands behind its queue and GPU views.
-
-## Open-source activity
-
-- [OpenHands / software-agent-sdk #5029](https://github.com/OpenHands/software-agent-sdk/pull/5029) (merged) — Normalized LLM usage telemetry through a typed adapter.
-- [Harbor #3491](https://github.com/harbor-framework/harbor/pull/3491) (merged) — Distinguished verifier environment startup timeouts from timeouts during verification.
-- [AIHOT #161](https://github.com/KKKKhazix/AIHOT/pull/161) (merged) — Committed event grouping and its completion receipt in the same database transaction.
-- [DeepMathLLM / Moonshine #4](https://github.com/DeepMathLLM/Moonshine/pull/4) (open) — Proposed a tool execution journal for recovery after an interrupted turn.
+- [Agentic Simulation Lab](https://github.com/Charlie-Wang-03/agentic-simulation-lab) — Orchestrates Ansys simulations and evaluates solver output against physical criteria.
+- [AI4Math Radar](https://github.com/Charlie-Wang-03/ai4math-radar) — Independently maintained research feed derived from AIHOT, with reports grouped by event.
 
 ## Public profile references
 

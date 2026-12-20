@@ -1,9 +1,9 @@
 # 👋 Yichuan Wang
 
-## Applied Mathematics × Scientific ML × AI Systems
+## Agent Infrastructure × Scientific Machine Learning
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=720&lines=Scientific+Machine+Learning;Agent+Reliability+%26+Infrastructure;Reproducible+Research+Workflows;Open-source+Engineering" alt="Scientific Machine Learning, AI4Science, AI4Math, agent reliability, reproducible research workflows, and open-source engineering" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=720&lines=Agent+Infrastructure+%26+Reliability;Neural+Operators+%26+Scientific+ML;Reproducible+Evaluation;Open-source+Engineering" alt="Agent infrastructure and reliability, neural operators and scientific ML, reproducible evaluation, open-source engineering" />
 </p>
 
 M.S. student in Applied Mathematics · Fudan University
@@ -14,30 +14,21 @@ M.S. student in Applied Mathematics · Fudan University
 
 ## 👨‍💻 About
 
-I am an Applied Mathematics M.S. student at Fudan University. My current interests include Scientific Machine Learning (Scientific ML), neural operators and PDEs, AI for Science & Mathematics (AI4Science / AI4Math), and practical AI systems.
+I study neural operators for partial differential equations (PDEs) at Fudan University. I’m interested in how reliably these models predict solutions when physical parameters or computational grids change.
 
-Alongside research, I maintain public projects and contribute upstream to open-source software, with current work spanning AI agents and agent reliability, research-intelligence tooling, reproducible research workflows, scientific computing, and developer tooling.
-
----
-
-## 🧭 Current Focus
-
-| Area | Exploring |
-| :--- | :--- |
-| **Scientific ML** | Neural operators, PDEs, and scientific machine learning for physical systems |
-| **Agent Engineering** | AI agents, agent reliability, research agents, and developer tooling |
-| **Open Source** | Public projects, upstream contributions, and reproducible research workflows |
+I also build infrastructure and debugging tools for AI agents. My work focuses on recovering interrupted runs, tracing model calls, and making evaluations reproducible.
 
 ---
 
-## 🛠️ Tools & Technologies
+## 🤝 Selected Open-source Contributions
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
+- **OpenHands SDK** — I normalized token counts from two model APIs so metrics, traces, and logs agree on usage. [#5029](https://github.com/OpenHands/software-agent-sdk/pull/5029)
+- **Harbor** — I separated environment startup timeouts from verifier execution timeouts in evaluation reports and added regression tests for both phases. [#3491](https://github.com/harbor-framework/harbor/pull/3491)
+- **LEAN-CHINA-LAW** — I added checkpoint recovery and offline replay for agents, then used Lean module dependencies to decide which tasks to rerun after a change. [#1919](https://github.com/lean-cn-law/lean-cn-law/pull/1919) · [#2246](https://github.com/lean-cn-law/lean-cn-law/pull/2246)
+- **AIHOT** — I made event grouping and model call receipts commit together. Fault injection confirmed that retries reused the saved response. [#161](https://github.com/KKKKhazix/AIHOT/pull/161)
+- **Creative-Intelligence** — I added checks for duplicate names and missing or altered archives before mathematical discovery runs resume. [#7](https://github.com/DeepMathLLM/Creative-Intelligence/pull/7)
+
+[Explore merged changes, proposals, and technical reports](CONTRIBUTIONS.md)
 
 ---
 
@@ -46,67 +37,73 @@ Alongside research, I maintain public projects and contribute upstream to open-s
 <table>
 <tr>
 <td width="50%" valign="top">
+  <h3><a href="https://github.com/Charlie-Wang-03/dsh-sightline">Sightline</a></h3>
+  <p><strong>Which instructions did a coding agent load?</strong></p>
+  <p>Compare the files DeepSeek Harness actually loaded with those Codex and Claude Code are predicted to load in the same directory.</p>
+  <p><code>TypeScript</code> · <code>Coding Agents</code> · <code>Diagnostics</code></p>
+</td>
+<td width="50%" valign="top">
+  <h3><a href="https://github.com/lean-cn-law/lean4terms">Lean4Terms</a></h3>
+  <p><strong>Which facts change the outcome of a contract dispute?</strong></p>
+  <p>I model competing interpretations of platform rules, search for counterexamples with Z3, and check the reasoning in Lean 4.</p>
+  <p><code>Lean 4</code> · <code>Z3</code> · <code>Python</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <h3><a href="https://github.com/lean-cn-law/lean-cn-law/pull/2197">LeanLawBench</a> · Upstream Contribution</h3>
+  <p><strong>Reproducible evaluation for research agents.</strong></p>
+  <p>I added task specifications, parallel execution of local agents, and offline checks of recorded runs against Lean verdicts.</p>
+  <p><code>Python</code> · <code>Lean 4</code> · <code>Agent Evaluation</code></p>
+</td>
+<td width="50%" valign="top">
   <h3><a href="https://github.com/Charlie-Wang-03/ai4math-chronicle">AI4Math Chronicle</a></h3>
-  <p><strong>A timeline-first, evidence-backed archive of major milestones in AI for Mathematics.</strong></p>
-  <p>A continuously maintained bilingual project with a public site, explicit editorial and verification methodology, machine-readable data, and citable releases.</p>
-  <p><code>AI4Math</code> · <code>Open Data</code> · <code>Evidence</code> · <code>Astro</code></p>
+  <p><strong>A bilingual timeline of milestones in mathematical AI.</strong></p>
+  <p>Follow each milestone back to its primary sources and see how far independent accounts corroborate the event.</p>
+  <p><code>AI4Math</code> · <code>Open Data</code> · <code>Astro</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <h3><a href="https://github.com/Charlie-Wang-03/agentic-simulation-lab">Agentic Simulation Lab</a></h3>
+  <p><strong>Physics checks for agent-run simulations.</strong></p>
+  <p>Agents run Ansys workflows and check solver output against physical criteria. The catalog covers 134 cases across 11 domains.</p>
+  <p><code>Python</code> · <code>Ansys</code> · <code>Scientific Computing</code></p>
 </td>
 <td width="50%" valign="top">
   <h3><a href="https://github.com/Charlie-Wang-03/ai4math-radar">AI4Math Radar</a></h3>
-  <p><strong>A curated, evidence-aware research-intelligence project for AI for Mathematics.</strong></p>
-  <p>Independently maintained and derived from the AIHOT open-source framework; combines an explicit selection policy, structured AI4Math data, deterministic validation, and a static public site. v0.1.0 is the first citable editorial baseline.</p>
-  <p><code>AI4Math</code> · <code>Research Intelligence</code> · <code>Evidence</code> · <code>TypeScript</code></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-  <h3><a href="https://github.com/Charlie-Wang-03/dsh-sightline">Sightline</a></h3>
-  <p><strong>Compare the workspace instruction surfaces seen by DeepSeek Harness, Codex, and Claude Code.</strong></p>
-  <p>A small developer tool that makes cross-agent instruction discovery differences visible, with explicit observed/predicted evidence semantics. The v0.1 release is available on npm and GitHub Releases.</p>
-  <p><code>Developer Tools</code> · <code>Coding Agents</code> · <code>DeepSeek Harness</code> · <code>TypeScript</code></p>
-</td>
-<td width="50%" valign="top">
-  <h3><a href="https://github.com/Charlie-Wang-03/zotero-mirror">Zotero Mirror</a></h3>
-  <p><strong>A versioned Zotero library for AI-assisted research.</strong></p>
-  <p>A reusable template syncs references, notes and annotations into a private GitHub repository. Zotero remains the source of record.</p>
-  <p><code>Zotero</code> · <code>Research Tools</code> · <code>GitHub Actions</code> · <code>Python</code></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-  <h3><a href="https://github.com/Charlie-Wang-03/slurm-dashboard">SLURM Dashboard</a></h3>
-  <p><strong>A teaching dashboard for new SLURM users.</strong></p>
-  <p>Cluster and GPU views show the shell commands behind each result so users can reproduce a query in their own terminal.</p>
-  <p><code>SLURM</code> · <code>GPU Monitoring</code> · <code>Scientific Computing</code> · <code>Python</code></p>
-</td>
-<td width="50%" valign="top">
-  <h3><a href="https://github.com/DeepMathLLM/Creative-Intelligence/pull/7">Creative-Intelligence · Upstream contribution</a></h3>
-  <p><strong>Recovery checks for mathematical discovery runs.</strong></p>
-  <p>My merged contribution checks for duplicate research objects and flags verified results whose archives are missing when a run resumes.</p>
-  <p><code>AI4Math</code> · <code>Research Agents</code> · <code>State Validation</code> · <code>Open Source</code></p>
+  <p><strong>A curated feed of new research in mathematical AI.</strong></p>
+  <p>I adapted AIHOT to group reports about the same result, link them to primary sources, and publish a static research feed.</p>
+  <p><code>TypeScript</code> · <code>AI4Math</code> · <code>Research Tools</code></p>
 </td>
 </tr>
 </table>
 
 ---
 
-## 🤝 Open-source Contributions
+## 🔬 Research
 
-- **OpenHands SDK · Model usage tracking** — Two LLM APIs report token counts under different field names. I replaced four separate lookups with one typed adapter, so metrics, traces and logs use the same count for each model call. [Merged #5029](https://github.com/OpenHands/software-agent-sdk/pull/5029)
-- **Creative-Intelligence · Research agent recovery** — A resumed discovery run could accept a previously tried name or trust a result whose archive had changed. I added name and file-integrity checks. The runner now flags both cases before work continues. [Merged #7](https://github.com/DeepMathLLM/Creative-Intelligence/pull/7)
-- **Harbor · Agent evaluation** — Evaluation reports could blame the verifier for a timeout before it had started. I fixed the error handling and added regression tests for both phases, so the report tells engineers whether to investigate environment startup or verification. [Merged #3491](https://github.com/harbor-framework/harbor/pull/3491)
-- **AIHOT · Reliable LLM retries** — An interruption could save an event grouping while leaving the model call marked incomplete. I made both writes commit together. Fault-injection tests showed retries reused the saved response without a second model call. [Merged #161](https://github.com/KKKKhazix/AIHOT/pull/161)
-- **Moonshine · Tool execution after a crash** — A tool can finish just before an agent crashes, leaving its outcome unknown on restart. I proposed recording each call before dispatch and blocking further calls when the outcome is uncertain, to avoid repeating an external action. [Open #4](https://github.com/DeepMathLLM/Moonshine/pull/4)
-- **OpenAI Codex · Desktop crash recovery** — After a Windows crash left the desktop app unable to start, I reproduced SQLite rollback error 776 on an isolated database copy, verified native recovery with integrity checks and SHA-256 comparisons, and restored the app without a reset. I shared the diagnostic evidence and startup recovery suggestions upstream. [Technical report #13971](https://github.com/openai/codex/issues/13971#issuecomment-7197099123)
+**Neural operators and scientific machine learning** · When do learned solution operators fail, and how can we isolate the cause?
+
+- **Generalization and robustness** — I study how parameter extrapolation, resolution changes, and noisy observations affect predictions and how errors accumulate over long rollouts.
+- **Evaluation** — I work on reproducible comparisons of numerical errors across models under comparable compute budgets.
+- **Physical systems** — I’m exploring operator learning for state estimation and control in dynamical systems.
 
 ---
 
-## 🔬 Research Interests
+## 🛠️ Engineering & Research Toolkit
 
-- Scientific Machine Learning
-- Neural Operators & Partial Differential Equations (PDEs)
-- AI for Science & Mathematics (AI4Science / AI4Math)
-- Learning-based methods for physical systems
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+| Area | Tools and practices |
+| :--- | :--- |
+| Agent infrastructure | Task scheduling, checkpoint recovery, tracing, evaluation replay |
+| Scientific computing | PyTorch, neural operators, numerical methods for PDEs |
+| Engineering and data | Python, TypeScript, GitHub Actions, PostgreSQL, SQLite |
+| Formal verification | Lean 4, Z3, counterexample search |
 
 ---
 
@@ -119,12 +116,6 @@ Alongside research, I maintain public projects and contribute upstream to open-s
 
 ## 📫 Connect
 
-Open to agent engineering internships and collaborations on scientific software.
+Open to research collaborations, open-source contributions, and engineering opportunities in AI infrastructure and scientific machine learning.
 
 [![Email](https://img.shields.io/badge/Email-yichuancharliewang%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yichuancharliewang@gmail.com)
-
----
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Charlie-Wang-03&theme=github_dark" alt="Yichuan Wang, Charlie-Wang-03 GitHub profile summary" />
-</p>
